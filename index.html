@@ -443,7 +443,7 @@
         ];
         const SIZES = ['small', 'medium', 'large'];
         const HOOK_OFFSET_X = 43;
-        const HOOK_OFFSET_Y = -36;
+        const HOOK_OFFSET_Y = -48;
 
         /* ========== DOM ========== */
         const $ = id => document.getElementById(id);
@@ -1343,7 +1343,7 @@
 
         function drawBoyAndRod() {
             const bx = rod.x - 5 * pxPerUnit;
-            const by = rod.y - 5 * pxPerUnit;
+            const by = rod.y - 17 * pxPerUnit;
             const boyW = 90 * pxPerUnit;
             const boyH = 70 * pxPerUnit;
             const bankG = ctx.createRadialGradient(bx, waterY, 0, bx, waterY, 55 * pxPerUnit);
